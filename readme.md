@@ -23,12 +23,11 @@ More importantly, a **soft ReLU training penalty** ($\mathcal{L} = \text{MSE} + 
 
 ## Figures
 
-![fig1_violation_rates.png]
+<img src="fig1_violation_rates.png" alt="Violation rates" width="750">
 
-![fig2_ood_entropy_scatter.png]
+<img src="fig2_ood_entropy_scatter.png" alt="OOD entropy scatter" width="750">
 
-![fig3_entropy_rmse.png]
-
+<img src="fig3_entropy_rmse.png" alt="Entropy RMSE" width="750">
 
 
 
