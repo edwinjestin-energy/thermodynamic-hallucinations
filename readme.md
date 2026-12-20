@@ -10,7 +10,7 @@ A reproducible **CoolProp + PyTorch** benchmark testing whether neural network s
 
 A standard neural surrogate trained with MSE loss looks accurate on clean interior data (0.00% violations), starts violating near the saturation dome (2.50%), and **hallucinates impossible negative entropy generation on 24.4% of unseen high-efficiency turbines** ($\eta = 0.93\text{--}0.995$).
 
-More importantly, a **soft ReLU training penalty** ($\mathcal{L} = \text{MSE} + \lambda\,\text{ReLU}(s_1 - \hat{s}_2)$) **still fails out of distribution (23.5% violations)** because the penalty goes silent wherever training points already satisfy $s_2 > s_1$. Replacing the soft penalty with a **hard architectural constraint** ($\hat{s}_2 = s_1 + \text{softplus}(z)$) guarantees **0.00% Second-Law violations across every regime** and lowers entropy RMSE by **24–38%**.
+More importantly, a **soft ReLU training penalty** (`L = MSE + λ · ReLU(s1 − ŝ2)`) **still fails out of distribution (23.5% violations)** because the penalty goes silent wherever training points already satisfy $s_2 > s_1$. Replacing the soft penalty with a **hard architectural constraint** (`ŝ2 = s1 + softplus(z)`) guarantees **0.00% Second-Law violations across every regime** and lowers entropy RMSE by **24–38%**.
 
 ## Benchmark Results (5 Random Seeds Each)
 
