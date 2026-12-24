@@ -1,5 +1,7 @@
 # Thermodynamic Hallucinations: Do Neural Surrogates Quietly Violate the Second Law?
 
+[[https://zenodo.org/badge/github/1504257908.svg]](https://doi.org/10.5281/zenodo.25597753)
+
 A reproducible **CoolProp + PyTorch** benchmark testing whether neural network surrogates for adiabatic steam turbines quietly violate the Second Law of Thermodynamics ($s_2 \ge s_1$) across clean, sparse/noisy, near-saturation wet-steam, and out-of-distribution (OOD) high-efficiency regimes.
 
 **Author:** Edwin Jestin (B.Tech Mechanical Engineering, KTU)
@@ -45,5 +47,3 @@ All thermodynamic ground-truth states are computed from CoolProp's exact IAPWS-9
 ## Tooling & AI-Assistance Note
 
 This project was developed independently without formal institutional lab access or faculty supervision. AI tools were used transparently as a study aid, coding assistant (scaffolding, debugging, and plotting), and editing aid. The problem framing, simulation runs, output verification, and physical interpretations were executed and reviewed by the author.
-
-[[https://zenodo.org/badge/DOI/10.5281/zenodo.25597753.svg]](https://doi.org/10.5281/zenodo.25597753)
