@@ -45,3 +45,5 @@ All thermodynamic ground-truth states are computed from CoolProp's exact IAPWS-9
 ## Tooling & AI-Assistance Note
 
 This project was developed independently without formal institutional lab access or faculty supervision. AI tools were used transparently as a study aid, coding assistant (scaffolding, debugging, and plotting), and editing aid. The problem framing, simulation runs, output verification, and physical interpretations were executed and reviewed by the author.
+
+[[https://zenodo.org/badge/DOI/10.5281/zenodo.25597753.svg]](https://doi.org/10.5281/zenodo.25597753)
