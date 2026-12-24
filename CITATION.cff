@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or report in your work, please cite it as below."
+title: "Thermodynamic Hallucinations: Do Neural Surrogates Quietly Violate the Second Law?"
+authors:
+  - family-names: "Jestin"
+    given-names: "Edwin"
+    affiliation: "APJ Abdul Kalam Technological University (B.Tech, Mechanical Engineering, 2021)"
+version: "1.0.0"
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/edwinjestin-energy/thermodynamic-hallucinations"
+url: "https://github.com/edwinjestin-energy/thermodynamic-hallucinations"
+abstract: "A reproducible CoolProp (IAPWS-95 Water) and PyTorch benchmark testing whether neural network surrogates for single-stage adiabatic steam turbines violate the Second Law of Thermodynamics (s2 >= s1) across clean, sparse/noisy, near-saturation wet-steam, and out-of-distribution high-efficiency regimes."
+keywords:
+  - thermodynamics
+  - second-law
+  - physics-constrained-ml
+  - neural-surrogates
+  - steam-turbine
+  - coolprop
+  - pytorch
+  - entropy

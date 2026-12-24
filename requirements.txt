@@ -1,0 +1,7 @@
+# Core dependencies for Thermodynamic Hallucinations benchmark
+# README reference stack: CoolProp 8.1 (IAPWS-95 Water), PyTorch 2.16, NumPy, Matplotlib
+# Install with: pip install -r requirements.txt
+CoolProp>=8.1
+torch>=2.0
+numpy>=1.24
+matplotlib>=3.7
