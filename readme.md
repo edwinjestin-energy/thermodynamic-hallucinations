@@ -41,3 +41,7 @@ python thermodynamic_hallucinations.py
 ```
 
 All thermodynamic ground-truth states are computed from CoolProp's exact IAPWS-95 `Water` equation of state.
+
+## Tooling & AI-Assistance Note
+
+This project was developed independently without formal institutional lab access or faculty supervision. AI tools were used transparently as a study aid, coding assistant (scaffolding, debugging, and plotting), and editing aid. The problem framing, simulation runs, output verification, and physical interpretations were executed and reviewed by the author.
